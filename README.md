@@ -1,6 +1,6 @@
 # Ondřej Úlehla
 
-Fullstack developer from Prague. Right now most of my work is automating business processes with AI agents, above all building the harness they run on: skills, rules, subagents and scripts, MCP servers that give them tools, and RAG indexes I then wire the agents into. Plenty of straight fullstack comes with it, along with sitting down with clients to work out which problems are worth automating at all. In my free time I build open-source tooling for AI agents.
+Fullstack developer from Prague. Right now most of my work is automating business processes with AI agents, above all building the harness they run on: skills, rules, subagents and scripts, MCP servers that give them tools, and RAG indexes I then wire the agents into. I also do a lot of ordinary fullstack work, and I talk to clients about which problems are worth automating in the first place. In my free time I build open-source tools for AI agents.
 
 🌐 [ulehla.dev](https://ulehla.dev) 
 
